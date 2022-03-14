@@ -1,59 +1,9 @@
 # Obsah
 
-[[_TOC_]]
-
-# 1. Členové týmu
-
-* Kirill Dumnov (dumk00)
-* Václav Jochim (jocv00)
-* Jiří Matějka (matj27)
-* Dmitrii Nikolaev (nikd01)
-* Viktor Vašek (vasv08)
-
 # 2. Zadaní úlohy
 Všichni známe jistě případ, kdy chceme vyrazit na výlet. Doma se oblečeme, připravíme si věci, vyrazíme a když za hodinu přijedeme na místo, zjistíme, že jsme se nevhodně oblékli. Naštěstí toto už se nám nikdy nestane díky této aplikaci. Aplikace totiž bude dle informací o počasí predikovat vhodný oděv.
 
 Uživatel aplikace si bude moct aplikaci personalizovat dle jeho preferencí počasí. Bude si moct upravit jeho teplotní limity (tedy např. teplotu, při které mu už obvykle bývá zima, či naopak příliš teplo). Dále si bude moci v aplikaci zvolit lokalitu, do které se chystá (toto bude realizováno “klikací” mapou ČR). Samozřejmě si bude moct do aplikace přidat i informace o svém šatníku. Na základě těchto uživatelem poskytnutých informací aplikace vráti uživateli doporučení na vhodný oděv.
-
-# 3. Seznam úkolů a jejich přiřazení členům týmu
-- **Zadání úlohy:**
-  - Jiří Matějka (matj27)
-
-- **Založení wiki:**
-  - Dmitrii Nikolaev (nikd01)
- 
-- **Use Case diagram:**
-  - Jiří Matějka (matj27)
-
-- **Use Cases**
-  - UC1: Dmitrii Nikolaev
-  - UC2: Dmitrii Nikolaev
-  - UC3: Dmitrii Nikolaev
-  - UC4: Jiří Matějka
-  - UC5: Jiří Matějka
-  - UC6: Jiří Matějka
-  - UC7: Kiril Dumnov
-  - UC8: Kiril Dumnov
-  - UC9: Václav Jochim
-  - UC10: Václav Jochim
-  - UC11: Viktor Vašek
-  - UC12: Viktor Vašek
-
-- **Class Diagram:**
-  - Václav Jochim (jocv00)
-
-- **Návrhy UI:**
-  - Viktor Vašek (vasv08)
-
-- **Návrh persistence dat:**
-  - Jiří Matějka (matj27)
-
-- **Návrh API pro zjištění počasí:**
-  - Dmitrii Nikolaev (nikd01)
-
-- **Testovací případy:**
-  - Kirill Dumnov (dumk00)
-
 
 # 4. Use Case diagram
 ![usecase_diagram](uploads/15e0f524ab7272fbd20cbac4fa743a8e/usecase_diagram.png)
