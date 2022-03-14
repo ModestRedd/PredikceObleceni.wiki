@@ -1,5 +1,3 @@
-# Obsah
-
 # 2. Zadaní úlohy
 Všichni známe jistě případ, kdy chceme vyrazit na výlet. Doma se oblečeme, připravíme si věci, vyrazíme a když za hodinu přijedeme na místo, zjistíme, že jsme se nevhodně oblékli. Naštěstí toto už se nám nikdy nestane díky této aplikaci. Aplikace totiž bude dle informací o počasí predikovat vhodný oděv.
 
