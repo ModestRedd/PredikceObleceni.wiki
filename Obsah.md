@@ -53,16 +53,11 @@ Struktura souborů:
 
 ![usecase_diagram](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/15e0f524ab7272fbd20cbac4fa743a8e/usecase_diagram.png)
 
-# 3. Class Diagram
-
-![class_diagram](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/e301a10bfea3d94d9a9713143b783f11/class-diagram-obleceni.pdf)
-
-
-# 3. Flow diagram aplikace
+# 4. Flow diagram aplikace
 
 ![flow_diagram](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/bcf549e39266b4679890366b6565b36e/PredpovedObleceniDiagram.jpg)
 
-# 3. Definované konvence
+# 5. Definované konvence
 - UseCase diagram byl vytvořen CASE nástrojem - programem ASTAH
 - Jednotlivé UseCase jsou popsány podle šablony z metodiky MMSP.
 - Názvy tříd, atributů, metod v Class diagrame odpovídají notaci PascalCase.
@@ -74,8 +69,8 @@ Struktura souborů:
 - Při zpracovávaní návrhu jsme komunikovali za pomoci Facebook Messenger, kde jsme probírali a schvalovali jednotlivé návrhy.
 
 
-# 4. Testovací případy
-## 4.1 Testovací případ č.1
+# 6. Testovací případy
+## 6.1 Testovací případ č.1
 - __Název testovacího případu:__  Založení nového outfitu
 - __Popis:__ Tento případ testuje založení nového outfitu, tedy use case s identifikátorem UC1. Očekávaným výsledkem je, že program uloží nastavení Spodku, Botů, Vrsku a Čepice od uživatele.
 - __Vstupní podmínky:__ Spuštěná aplikace
@@ -90,7 +85,7 @@ Struktura souborů:
 | Celkový výsledek        | OK                                              |                                                                                                                                                                        |                     |
 
 
-## 4.2 Testovací případ č.2
+## 6.2 Testovací případ č.2
 - __Název testovacího případu:__  Upravit outfit
 - __Popis:__ Tento případ testuje upravení již existujícího outfitu, tedy use case s identifikátorem UC2. Očekávaným výsledkem je, že  program změní nastavení Spodku, Botů, Vrsku a Čepice od uživatele, v outfitu, který již existuje.  
 - __Vstupní podmínky:__ Spuštěná aplikace
@@ -104,7 +99,7 @@ Struktura souborů:
 | Celkový výsledek        | OK                                      |                                                                                                                                                                        |                     |
 
 
-## 4.3 Testovací případ č.3
+## 6.3 Testovací případ č.3
 - __Název testovacího případu:__  Založení nového intervalu mezi daty
 - __Popis:__ Tento případ testuje založení nového intervalu mezi daty, tedy use case s identifikátorem UC8. Očekávaným výsledkem je, že  program uloží nastavení data od a data do.
 - __Vstupní podmínky:__ Spuštěná aplikace
@@ -118,7 +113,7 @@ Struktura souborů:
 | Celkový výsledek        | OK                                       |                                       |                     |
 
 
-## 4.4 Testovací případ č.4
+## 6.4 Testovací případ č.4
 - __Název testovacího případu:__  Zvolit novou lokalitu
 - __Popis:__ Tento případ testuje založení nové lokality, která bude nutná na předpověď oblečení, tedy use case s identifikátorem UC4. Očekávaným výsledkem je, že program uloží nastavení lokace.
 - __Vstupní podmínky:__ Spuštěná aplikace
@@ -131,7 +126,7 @@ Struktura souborů:
 | 3.                      | Stisknutí tlačítka pro založení nové lokality. | V případě, že lokace vybrána není správně, požadavek není akceptován. Pokud lokace vybrána správně, lokalita v nastavení bude aktualizovana. | OK                  |
 | Celkový výsledek        | OK                                             |                                                                                                                                             |                     |
 
-## 4.5 Testovací případ č.5
+## 6.5 Testovací případ č.5
 - __Název testovacího případu:__ Načtení lokací
 - __Popis:__ Tento případ testuje načtení lokací, tedy use case s identifikátorem UC5. Očekávaným výsledkem je, že  program načte uložené lokace.  
 - __Vstupní podmínky:__ Spuštěná aplikace
@@ -145,7 +140,7 @@ Struktura souborů:
 
 
 
-## 4.6 Testovací případ č.6
+## 6.6 Testovací případ č.6
 - __Název testovacího případu:__  Předpovědět oblečení
 - __Popis:__ Tento případ testuje získání předpovědí oblečení na vybrané nastavení teplot a lokace, tedy use case s identifikátorem UC7. Očekávaným výsledkem je, že program sdělí nám správný outfit na vybrané nami nastavení.
 - __Vstupní podmínky:__ Spuštěná aplikace, uživatel zadal údaje o datech a lokaci.
