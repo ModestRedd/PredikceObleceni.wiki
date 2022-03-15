@@ -44,7 +44,7 @@ Struktura souborů:
 ]
 ```
 ## Logický model
-![logicky_model_databaze](uploads/029b6e14233dcb349b6f956f72aa4cc5/logicky.png)
+![logicky_model_databaze](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/15e0f524ab7272fbd20cbac4fa743a8e/usecase_diagram.png)
 
 ## Relační model
 ![relacni_model_databaze](uploads/ce24633e5ba6a2cc2f723c490ffbb888/relacni.png)
