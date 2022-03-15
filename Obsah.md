@@ -49,6 +49,15 @@ Struktura souborů:
 ## Relační model
 ![relacni_model_databaze](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/ce24633e5ba6a2cc2f723c490ffbb888/relacni.png)
 
+# 3. UseCase Diagram
+
+![usecase_diagram](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/15e0f524ab7272fbd20cbac4fa743a8e/usecase_diagram.png)
+
+# 3. Class Diagram
+
+![class_diagram](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/e301a10bfea3d94d9a9713143b783f11/class-diagram-obleceni.pdf)
+
+
 # 3. Flow diagram aplikace
 
 ![flow_diagram](https://gitlab.com/viktor.vasek/predikceoblecenidlepocasi/-/wikis/uploads/bcf549e39266b4679890366b6565b36e/PredpovedObleceniDiagram.jpg)
