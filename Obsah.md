@@ -4,7 +4,7 @@ Všichni známe jistě případ, kdy chceme vyrazit na výlet. Doma se oblečeme
 Uživatel aplikace si bude moct aplikaci personalizovat dle jeho preferencí počasí. Bude si moct upravit jeho teplotní limity (tedy např. teplotu, při které mu už obvykle bývá zima, či naopak příliš teplo). Dále si bude moci v aplikaci zvolit lokalitu, do které se chystá (toto bude realizováno “klikací” mapou ČR). Samozřejmě si bude moct do aplikace přidat i informace o svém šatníku. Na základě těchto uživatelem poskytnutých informací aplikace vráti uživateli doporučení na vhodný oděv.
 
 # 4. Use Case diagram
-![usecase_diagram](https://ibb.co/8mR0V8y)
+![](https://ibb.co/8mR0V8y)
 ## 4.1. Specifikace případů užití
 [usecase_popis.pdf](uploads/39b71f6fdfaf7a93d8bfb4a2462058b7/usecase_popis.pdf)
 
